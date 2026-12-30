@@ -1,0 +1,10 @@
+age,quantity,se_pp,se_zero_singletons_pp
+18–34,Has a provider,2.388928,2.295208
+18–34,No provider,2.995723,2.878197
+18–34,Provider gap,3.830509,3.680234
+35–49,Has a provider,2.502929,2.404737
+35–49,No provider,4.388075,4.215926
+35–49,Provider gap,5.056954,4.858564
+50–64,Has a provider,2.364114,2.271367
+50–64,No provider,7.766094,7.461422
+50–64,Provider gap,8.122161,7.803520

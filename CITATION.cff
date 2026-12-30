@@ -1,0 +1,10 @@
+cff-version: 1.2.0
+message: "Please cite this portfolio project and the CDC BRFSS source data."
+title: "HIV testing and access to a personal provider in Texas"
+type: software
+authors:
+  - family-names: Gor
+    given-names: Kira
+version: 1.0.0
+date-released: 2026-12-25
+license: MIT

@@ -1,0 +1,15 @@
+{
+  "texas_records": 6250,
+  "age_18_64": 4127,
+  "unknown_age": 130,
+  "no_valid_provider": 70,
+  "no_valid_test": 628,
+  "complete_cases": 3445,
+  "strata": 52,
+  "psus": 6250,
+  "design_df": 6198,
+  "archive_sha256": "d26a8b391aa2966b58dc2a3ffddf8da050e9f38eb143d0f5ca7b3d21ece08f98",
+  "singleton_strata": 4,
+  "complete_case_weight_share": 0.8142617439228902,
+  "sql_max_abs_difference_pp": 4.263256414560601e-14
+}
